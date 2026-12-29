@@ -1,0 +1,8 @@
+name = "india-arabia-satta-king"
+main = "worker.js"
+compatibility_date = "2026-12-29"
+
+[[d1_databases]]
+binding = "ARABIA_DB"
+database_name = "arabia-db"
+database_id = "YOUR_D1_DATABASE_ID"
